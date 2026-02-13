@@ -60,6 +60,7 @@
 		D30A4D092F3F74E900344F40 /* Exceptions for "Piki" folder in "Piki" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				AppIcon.icon,
 				Assets.xcassets,
 				ContentView.swift,
 				PikiApp.swift,
@@ -70,6 +71,7 @@
 		D30A4D0A2F3F74E900344F40 /* Exceptions for "Piki" folder in "ImageProcessor" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				AppIcon.icon,
 				Assets.xcassets,
 				ContentView.swift,
 				PikiApp.swift,
